@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TraceDeck Privacy Policy</title>
+<style>body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1d1d1f;background:#fff}
+h1{font-size:28px}h2{font-size:20px;margin-top:32px}a{color:#2f5cff}li{margin:6px 0}
+@media (prefers-color-scheme:dark){body{background:#0f1115;color:#e6e6e6}a{color:#7fa0ff}}</style></head>
+<body>
+<h1>TraceDeck Privacy Policy</h1>
+<p>Effective date: December 9, 2026</p>
+<p>TraceDeck is an app for monitoring and controlling AI agents, automations and servers that you already use. It is built to be local-first: <strong>TraceDeck has no accounts and no servers of its own, and the developer of TraceDeck does not receive, collect, sell or share your data.</strong></p>
+<p>This policy explains what the app stores on your device, what it sends to services you choose, and how to delete it.</p>
+<h2>Summary</h2>
+<ul>
+<li>No account, no sign-up, no ads.</li>
+<li>No analytics, tracking or crash-reporting tools.</li>
+<li>Everything you add stays on your device, encrypted where it is sensitive.</li>
+<li>The app talks only to services you connect yourself, using your own credentials.</li>
+<li>Uninstalling TraceDeck deletes all of its data from your device.</li>
+</ul>
+<h2>Data stored on your device</h2>
+<p>TraceDeck stores the following only on your device:</p>
+<ul>
+<li><strong>Connections and credentials:</strong> API keys, tokens, passwords, private keys and VPN keys you enter. These are kept in an encrypted vault protected by Android Keystore. In Strict mode they can only be unlocked with your fingerprint, face or screen lock.</li>
+<li><strong>Activity from your services:</strong> runs, traces, errors, costs, alerts and approval requests that the app fetches from the services you connect.</li>
+<li><strong>Your work in the app:</strong> saved API requests and responses, server profiles, VPN profiles, evaluation results and settings.</li>
+<li><strong>A security audit log:</strong> a record of when credentials were used, added or removed, and other security events, so you can review them.</li>
+</ul>
+<p>This data is excluded from Android cloud backup and from device-to-device transfer. Screens that show secrets are blocked from screenshots and the recent-apps preview.</p>
+<h2>Data sent to services you choose</h2>
+<p>TraceDeck sends data only when it is needed for a feature you use, and only to the service involved. Data goes directly from your device to that service; it never passes through the developer. These services include:</p>
+<ul>
+<li><strong>Automation and AI-tracing platforms</strong>, such as n8n, Make, LangSmith, Langfuse and GitHub Actions: the app uses your credentials to read runs and, when you ask, to retry runs or change workflows.</li>
+<li><strong>AI providers</strong>, such as Anthropic, OpenAI, OpenRouter and Hugging Face: when you use an AI feature (such as explaining a failure, Ask your ops, the Playground or Evals), the text needed for that request is sent to the provider you selected, using your own API key. When the app builds a request from your data, such as a failed run or a summary of your operations, it first removes secrets it can detect, such as API keys and tokens. Prompts you type yourself, for example in the Playground, are sent as written.</li>
+<li><strong>Notebooks and datasets</strong>, such as Kaggle, Google Colab and NotebookLM: opened or shared only when you tap to do so.</li>
+<li><strong>Your relay:</strong> if you set up Claude Code approvals or Functions, events travel through a relay that <strong>you</strong> deploy on your own Cloudflare account. The developer has no access to it.</li>
+<li><strong>Servers you add:</strong> SSH, SFTP, FTP/FTPS, PostgreSQL and MySQL/MariaDB servers, webhooks and any API you call with the API client.</li>
+<li><strong>Your VPN server:</strong> see the VPN section below.</li>
+</ul>
+<p>How these services handle your data is governed by their own privacy policies. Plain FTP and some database connections may not be encrypted in transit; the app warns you where this applies, and you choose whether to use them.</p>
+<h2>VPN client</h2>
+<p>TraceDeck includes a WireGuard VPN client so you can reach private servers. When you turn it on, your device&#x27;s network traffic is sent through the encrypted tunnel to <strong>the VPN server you configured</strong>, which is run by you or your organization, not by TraceDeck. The app does not inspect, log, collect or share the traffic that passes through the VPN, and it does not use the VPN for advertising or to change other apps&#x27; traffic. It only shows connection status and data counts on your device.</p>
+<h2>Purchases</h2>
+<p>TraceDeck Pro is a one-time purchase handled by Google Play. Google processes the payment under its own privacy policy. The app receives only whether the purchase is valid, never your payment details.</p>
+<h2>Device permissions</h2>
+<ul>
+<li><strong>Internet and network state:</strong> to connect to the services you add.</li>
+<li><strong>Notifications:</strong> to alert you about failures, budgets and approval requests. You can turn these off at any time.</li>
+<li><strong>Biometrics:</strong> to unlock the app and the vault. Android handles your fingerprint or face; TraceDeck never receives biometric data.</li>
+<li><strong>VPN:</strong> only when you turn on the VPN client, after Android asks for your consent.</li>
+<li><strong>Run at startup and background work:</strong> to check your services on a schedule and keep alerts working.</li>
+<li><strong>Google Play Billing:</strong> for the Pro purchase.</li>
+</ul>
+<p>Files are opened or saved only through Android&#x27;s file picker, when you choose them.</p>
+<h2>Sharing</h2>
+<p>TraceDeck does not sell or share your data with anyone. Content leaves the app only when you choose to share it, for example by sending a run brief to NotebookLM or another app through Android&#x27;s share sheet.</p>
+<h2>Reporting AI responses</h2>
+<p>Every AI response in the app has a <strong>Report</strong> option. A report is sent only if you choose to send it. It contains the response and any note you add, and it is sent by email from your device to the developer, only so that harmful output can be reviewed.</p>
+<h2>Retention and deletion</h2>
+<p>Data stays on your device until you delete it. You can remove any connection, server, VPN profile, saved request or credential in the app, and removing a connection removes its credentials from the vault. Uninstalling TraceDeck, or clearing its storage in Android settings, deletes all of its data. Because the developer holds no data about you, there is nothing else to delete. Data you sent to third-party services is held by them; use their tools to delete it.</p>
+<h2>Security</h2>
+<p>Credentials are encrypted with keys protected by Android Keystore and are never shown in full after you save them. Connections use HTTPS, and SSH server identities are checked so a changed server key is refused. No method of storage or transmission is perfectly secure, but the app is designed so that your data does not leave your device unless a feature you use requires it.</p>
+<h2>Children</h2>
+<p>TraceDeck is a tool for software developers and is not directed at children under 13. The developer does not knowingly collect any data from children.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be published at this address and in the app, with a new effective date.</p>
+<h2>Contact</h2>
+<p>Questions or requests about privacy: open an issue at <a href="https://github.com/Suvrakar/tracedeck-privacy/issues">https://github.com/Suvrakar/tracedeck-privacy/issues</a></p>
+</body></html>
