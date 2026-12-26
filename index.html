@@ -7,12 +7,14 @@ h1{font-size:28px}h2{font-size:20px;margin-top:32px}a{color:#2f5cff}li{margin:6p
 <body>
 <h1>TraceDeck Privacy Policy</h1>
 <p>Effective date: December 26, 2026</p>
-<p>TraceDeck is an app for monitoring and controlling AI agents, automations and servers that you already use. It is built to be local-first: <strong>TraceDeck has no accounts and no servers of its own, and the developer of TraceDeck does not receive, collect, sell or share your data.</strong></p>
+<p>TraceDeck is an app for monitoring and controlling AI agents, automations and servers that you already use. It is built to be local-first: <strong>TraceDeck has no accounts and no servers of its own, and the developer of TraceDeck does not receive, collect or sell your data.</strong> The free version shows ads from Google AdMob; when ads are shown, Google, as the ad provider, collects device and advertising identifiers as described in &quot;Ads (free version)&quot; below. TraceDeck Pro has no ads.</p>
 <p>This policy explains what the app stores on your device, what it sends to services you choose, and how to delete it.</p>
 <h2>Summary</h2>
 <ul>
-<li>No account, no sign-up, no ads.</li>
-<li>No analytics, tracking or crash-reporting tools.</li>
+<li>No account, no sign-up.</li>
+<li>Free version only: a few ads from Google AdMob (an optional ad you choose to watch for extra free use, and small ad cards in some lists). TraceDeck Pro has no ads.</li>
+<li>No analytics or crash-reporting tools of our own.</li>
+<li>Nothing you add to TraceDeck (connections, keys, runs, server output, prompts) is ever given to an ad provider.</li>
 <li>Everything you add stays on your device, encrypted where it is sensitive.</li>
 <li>The app talks only to services you connect yourself, using your own credentials.</li>
 <li>Uninstalling TraceDeck deletes all of its data from your device.</li>
@@ -43,6 +45,11 @@ h1{font-size:28px}h2{font-size:20px;margin-top:32px}a{color:#2f5cff}li{margin:6p
 <p>TraceDeck includes a WireGuard VPN client so you can reach private servers. When you turn it on, your device&#x27;s network traffic is sent through the encrypted tunnel to <strong>the VPN server you configured</strong>, which is run by you or your organization, not by TraceDeck. The app does not inspect, log, collect or share the traffic that passes through the VPN, and it does not use the VPN for advertising or to change other apps&#x27; traffic. It only shows connection status and data counts on your device.</p>
 <h2>Purchases</h2>
 <p>TraceDeck Pro is a one-time purchase handled by Google Play. Google processes the payment under its own privacy policy. The app receives only whether the purchase is valid, never your payment details.</p>
+<h2>Ads (free version)</h2>
+<p>The free version of TraceDeck shows ads from Google AdMob: an ad you can choose to watch when you reach a free limit (for one more free agent run or more questions), and a small ad card at the end of some lists (Home, Activity and the agent shop). Ads never appear on screens that show your keys, passwords, logs or server output, and never in TraceDeck Pro.</p>
+<p>When an ad is requested or shown, Google AdMob collects information such as your device&#x27;s advertising ID, IP address (used for approximate location), device and app information, and how you interact with the ad, to show, measure and protect ads against fraud. Google handles this data under its own policy: https://policies.google.com/technologies/ads</p>
+<p>In the European Economic Area, the UK and Switzerland, TraceDeck asks for your consent through Google&#x27;s consent form before personalized ads are shown, and you can change your choice at any time in Settings → Ads. Elsewhere you can turn off personalized ads, or reset or delete your advertising ID, in Android&#x27;s settings (Settings → Privacy → Ads).</p>
+<p>TraceDeck sends nothing you added to the app (connection names, hosts, credentials, runs, prompts or server output) to Google AdMob or any other ad provider.</p>
 <h2>Device permissions</h2>
 <ul>
 <li><strong>Internet and network state:</strong> to connect to the services you add.</li>
@@ -52,14 +59,15 @@ h1{font-size:28px}h2{font-size:20px;margin-top:32px}a{color:#2f5cff}li{margin:6p
 <li><strong>VPN:</strong> only when you turn on the VPN client, after Android asks for your consent.</li>
 <li><strong>Run at startup and background work:</strong> to check your services on a schedule and keep alerts working.</li>
 <li><strong>Google Play Billing:</strong> for the Pro purchase.</li>
+<li><strong>Advertising ID (free version):</strong> used by Google AdMob to show and measure ads. You can reset or delete it in Android&#x27;s settings.</li>
 </ul>
 <p>Files are opened or saved only through Android&#x27;s file picker, when you choose them.</p>
 <h2>Sharing</h2>
-<p>TraceDeck does not sell or share your data with anyone. Content leaves the app only when you choose to share it, for example by sending a run brief to NotebookLM or another app through Android&#x27;s share sheet.</p>
+<p>TraceDeck does not sell your data. In the free version, Google AdMob receives the device information described in &quot;Ads (free version)&quot;; nothing you added to the app is shared with it. Content leaves the app only when you choose to share it, for example by sending a run brief to NotebookLM or another app through Android&#x27;s share sheet.</p>
 <h2>Reporting AI responses</h2>
 <p>Every AI response in the app has a <strong>Report</strong> option. A report is sent only if you choose to send it. It contains the response and any note you add, and it is sent by email from your device to the developer, only so that harmful output can be reviewed.</p>
 <h2>Retention and deletion</h2>
-<p>Data stays on your device until you delete it. You can remove any connection, server, VPN profile, saved request or credential in the app, and removing a connection removes its credentials from the vault. Uninstalling TraceDeck, or clearing its storage in Android settings, deletes all of its data. Because the developer holds no data about you, there is nothing else to delete. Data you sent to third-party services is held by them; use their tools to delete it.</p>
+<p>Data stays on your device until you delete it. You can remove any connection, server, VPN profile, saved request or credential in the app, and removing a connection removes its credentials from the vault. Uninstalling TraceDeck, or clearing its storage in Android settings, deletes all of its data. Because the developer holds no data about you, there is nothing else to delete. Data you sent to third-party services is held by them; use their tools to delete it. Ad data collected by Google AdMob in the free version is held by Google; you can reset your advertising ID in Android&#x27;s settings.</p>
 <h2>Security</h2>
 <p>Credentials are encrypted with keys protected by Android Keystore and are never shown in full after you save them. Connections use HTTPS, and SSH server identities are checked so a changed server key is refused. In addition, TraceDeck:</p>
 <ul>
@@ -78,6 +86,7 @@ h1{font-size:28px}h2{font-size:20px;margin-top:32px}a{color:#2f5cff}li{margin:6p
 <li>a rooted, jailbroken or otherwise modified device, or a device running an outdated or unofficial operating system;</li>
 <li>someone else having access to your unlocked device or knowing your screen lock;</li>
 <li>services, servers or networks you connect TraceDeck to.</li>
+<li>the content of ads, and the sites or apps they lead to, which are provided by Google and advertisers, not by the developer.</li>
 </ul>
 <p>Nothing in this policy excludes or limits any liability or rights that cannot be excluded or limited under the law that applies to you.</p>
 <h2>Children</h2>
